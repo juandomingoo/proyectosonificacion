@@ -4,7 +4,7 @@
 **Autor:** Juan Domingo Pastorino · Universidad Adolfo Ibáñez · 2026
 
 🔊 **Demo:** https://juandomingoo.github.io/proyectosonificacion/
-🎬 **Video:** [ver video](PEGAR-AQUÍ-EL-LINK-DEL-VIDEO)
+🎬 **Video:** [ver video](https://www.youtube.com/watch?v=N1FkPw1tBaE)
 
 ---
 
